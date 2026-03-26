@@ -1,0 +1,14 @@
+# ENV
+.env
+backend/pipeline/.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# arquivos gerados
+*.pdf
+*.xlsx
